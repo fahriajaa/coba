@@ -1,0 +1,560 @@
+body {
+  font-family: Raleway, sans-serif;
+  background: #f6f8fd;
+}
+
+.bg-nav {
+  background: linear-gradient(to right, #961313, #d62727);
+  box-shadow: #000000 0px 3px 20px;
+  background: linear-gradient(to right, #961313, #d62727);
+  box-shadow: #000000 0px 3px 20px;
+}
+
+.mt--2 {
+  margin-top: -0.5rem !important;
+}
+
+.hr-dotted {
+  border-top: 1px dotted;
+  opacity: .25;
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: #ffffff !important;
+  color: #ffffff !important;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.4s;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+  color: #000000 !important;
+  color: #000000 !important;
+}
+
+
+
+/* Dropdown */
+.dropdown-menu {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.dropdown-item {
+  color: #31316a;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+.dropdown-item:hover {
+  background-color: #f8f9fa;
+  color: #000000;
+/* Dropdown */
+.dropdown-menu {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.dropdown-item {
+  color: #31316a;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+.dropdown-item:hover {
+  background-color: #f8f9fa;
+  color: #000000;
+}
+
+/* Main Content */
+.hero-section img {
+  object-fit: cover;
+  width: 100%;
+  border-radius: 14px;
+}
+
+/* 2 Konten */
+.promo-card {
+    background: linear-gradient(to right, #e40000, #b63030);
+    color: white;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.promo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.promo-card h5 {
+    font-size: 1.1rem;
+}
+
+.promo-card p {
+    color: #fff; /* sebelumnya #555 (tidak kontras) */
+    line-height: 1.6;
+}
+
+.bg-owner {
+  background: #fff;
+}
+
+.bg-owner:hover{
+  background-color: #961313;
+  color: #000000;
+}
+
+/* Running Text */
+.running-bar {
+    background: linear-gradient(to right, #961313, #d62727);
+    color: #ffffff;
+    padding: 12px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    white-space: nowrap;
+}
+
+.running-text {
+    display: inline-block;
+    padding-left: 100%;
+    animation: berjalan 25s linear infinite;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+@keyframes berjalan {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* About Me */
+.text-justify {
+  text-align: justify;
+/* Main Content */
+.hero-section img {
+  object-fit: cover;
+  width: 100%;
+  border-radius: 14px;
+}
+
+/* 2 Konten */
+.promo-card {
+    background: linear-gradient(to right, #e40000, #b63030);
+    color: white;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.promo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.promo-card h5 {
+    font-size: 1.1rem;
+}
+
+.promo-card p {
+    color: #fff; /* sebelumnya #555 (tidak kontras) */
+    line-height: 1.6;
+}
+
+.bg-owner {
+  background: #fff;
+}
+
+.bg-owner:hover{
+  background-color: #961313;
+  color: #000000;
+}
+
+/* Running Text */
+.running-bar {
+    background: linear-gradient(to right, #961313, #d62727);
+    color: #ffffff;
+    padding: 12px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    white-space: nowrap;
+}
+
+.running-text {
+    display: inline-block;
+    padding-left: 100%;
+    animation: berjalan 25s linear infinite;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+@keyframes berjalan {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* About Me */
+.text-justify {
+  text-align: justify;
+}
+
+
+
+.feature-icon-1 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 5rem;
+  height: 5rem;
+  font-size: 3rem;
+  color: #fff;
+  border-radius: 100%;
+}
+
+.btn-social-media {
+  color: #31316a;
+  background-color: #cdcfdf;
+  border-color: #cdcfdf;
+  width: 2rem;
+  height: 2rem;
+  padding: 1.2rem;
+  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100%;
+}
+
+.btn-social-media:hover {
+  color: #fff;
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+/* PELAYANAN */
+/* Background Honda */
+.services-section {
+  background: linear-gradient(135deg, #b60000, #ff1f1f);
+  padding-bottom: 80px;
+  padding-top: 90px;
+}
+/* Logo di samping judul */
+.honda-logo {
+  height: 48px;
+  width: auto;
+  filter: drop-shadow(0 3px 4px rgba(0,0,0,0.4));
+  animation: fadeLogo 0.9s ease forwards;
+}
+
+/* Logo fade animation */
+@keyframes fadeLogo {
+  from {
+      opacity: 0;
+      transform: translateY(-10px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+/* Title */
+.section-title {
+  color: #ffffff;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 3px 12px rgba(0,0,0,0.4);
+}
+
+/* Service card */
+.service-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  transition: all 0.35s ease;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.2);
+  border: 1px solid rgba(255,255,255,0.3);
+  cursor: pointer;
+}
+
+/* Image wrapper (rounded + glowing) */
+.img-wrapper {
+  overflow: hidden;
+  border-radius: 14px;
+  border: 3px solid rgba(255,255,255,0.35);
+  transition: 0.4s;
+}
+
+.service-img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+/* Hover - 3D Lift + Zoom */
+.service-card:hover {
+  transform: translateY(-14px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  border-color: #ffffff;
+}
+
+.service-card:hover .service-img {
+  transform: scale(1.12);
+}
+
+/* Title styling */
+.service-title {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+/* Fade-in animation */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.fade-up:nth-child(1) { animation-delay: 0.2s; }
+.fade-up:nth-child(2) { animation-delay: 0.4s; }
+.fade-up:nth-child(3) { animation-delay: 0.6s; }
+
+@keyframes fadeUp {
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+/* Produk */
+.product-card{
+  transition: transform 0.5s;
+}
+
+.product-card:hover{
+  transform: translateY(-15px);
+}
+
+/* Title */
+.section-title {
+  color: #e62a09;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 3px 12px rgba(244, 241, 241, 0.4);
+}
+
+.product-card{
+    border: 1px solid #000000;
+    background-color: #d1cccc;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    width: 350px;
+}
+
+.card-motor img {
+    width: 100%;
+    border-radius: 15px; /* biar gambar sudutnya membulat */
+}
+
+.card-motor h3 {
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.product-image {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+  }
+}
+
+/* PELAYANAN */
+/* Background Honda */
+.services-section {
+  background: linear-gradient(135deg, #b60000, #ff1f1f);
+  padding-bottom: 80px;
+  padding-top: 90px;
+}
+/* Logo di samping judul */
+.honda-logo {
+  height: 48px;
+  width: auto;
+  filter: drop-shadow(0 3px 4px rgba(0,0,0,0.4));
+  animation: fadeLogo 0.9s ease forwards;
+}
+
+/* Logo fade animation */
+@keyframes fadeLogo {
+  from {
+      opacity: 0;
+      transform: translateY(-10px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+/* Title */
+.section-title {
+  color: #ffffff;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 3px 12px rgba(0,0,0,0.4);
+}
+
+/* Service card */
+.service-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  transition: all 0.35s ease;
+  box-shadow: 0 10px 22px rgba(0,0,0,0.2);
+  border: 1px solid rgba(255,255,255,0.3);
+  cursor: pointer;
+}
+
+/* Image wrapper (rounded + glowing) */
+.img-wrapper {
+  overflow: hidden;
+  border-radius: 14px;
+  border: 3px solid rgba(255,255,255,0.35);
+  transition: 0.4s;
+}
+
+.service-img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+/* Hover - 3D Lift + Zoom */
+.service-card:hover {
+  transform: translateY(-14px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+  border-color: #ffffff;
+}
+
+.service-card:hover .service-img {
+  transform: scale(1.12);
+}
+
+/* Title styling */
+.service-title {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+/* Fade-in animation */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+
+.fade-up:nth-child(1) { animation-delay: 0.2s; }
+.fade-up:nth-child(2) { animation-delay: 0.4s; }
+.fade-up:nth-child(3) { animation-delay: 0.6s; }
+
+@keyframes fadeUp {
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+/* Produk */
+.product-card{
+  transition: transform 0.5s;
+}
+
+.product-card:hover{
+  transform: translateY(-15px);
+}
+
+/* Title */
+.section-title {
+  color: #e62a09;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 3px 12px rgba(244, 236, 236, 0.4);
+}
+
+.product-card{
+    border: 1px solid#f70707;
+    background-color: #d1cccc;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    width: 350px;
+}
+
+.card-motor img {
+    width: 100%;
+    border-radius: 15px; /* biar gambar sudutnya membulat */
+}
+
+.card-motor h3 {
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.product-image {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+  }
+
+/* Footer */
+.footer {
+  background-color: #bb2c2c;
+}
+
+.footer {
+  background-color: #bb2c2c;
+}
+
+.footer .copyright a {
+  color: #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer .copyright a:hover {
+  color: #eb2d2d;
+}
+
+.footer .link a {
+  color: #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer .link a:hover {
+  color: #000000;
+  color: #000000;
+}
